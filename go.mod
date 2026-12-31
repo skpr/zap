@@ -1,6 +1,6 @@
 module github.com/skpr/zap
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/aquasecurity/table v1.11.0
@@ -23,5 +23,5 @@ require (
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
 	golang.org/x/sys v0.29.0 // indirect
 	golang.org/x/term v0.0.0-20220526004731-065cf7ba2467 // indirect
-	golang.org/x/text v0.28.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
